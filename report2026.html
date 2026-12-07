@@ -31230,7 +31230,7 @@ Figure 1: Analyzed countries grouped by income status.
 <h2 class="anchored" data-anchor-id="data-and-methodology">Data and Methodology</h2>
 <section id="data-collection" class="level3 section-card">
 <h3 class="anchored" data-anchor-id="data-collection">Data collection</h3>
-<p>We collect job advertisements from <strong>Indeed</strong> and <strong>Careerjet</strong>, two large aggregators with country-specific sites across the markets covered in this study. The analytical sample shown here comprises <strong>1,274,934 postings</strong> covering March 2025 – April 2026. Collection ran <strong>daily for a full year</strong> because high-volume portals often stop returning results after a limited number of pages. Collecting every day reduced the risk of missing vacancies that would no longer be reachable if the portals were queried less frequently.</p>
+<p>We collect job advertisements from a <strong>major job posting aggregator</strong> with country-specific sites across the markets covered in this study. The analytical sample shown here comprises <strong>1,274,934 postings</strong> covering March 2025 – April 2026. Collection ran <strong>daily for a full year</strong> because high-volume portals often stop returning results after a limited number of pages. Collecting every day reduced the risk of missing vacancies that would no longer be reachable if the portal were queried less frequently.</p>
 <button type="button" class="modal-link-btn" data-bs-toggle="modal" data-bs-target="#dataCollectionModal">
   Read more
   <span aria-hidden="true">↗</span>
@@ -31244,10 +31244,10 @@ Figure 1: Analyzed countries grouped by income status.
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">
-        <p>We use two aggregators: <strong>Indeed</strong>, the most established platform in the sample, and <strong>Careerjet</strong>, a newer but growing platform. We selected them because both provide dedicated country-level sites across the markets included in the analysis.</p>
-        <p>For all country-platform combinations, we developed Python web scrapers that retrieve job postings and extract core information such as job title, job description, company name, salary, job and company location, posting date, contract type, remote-work status, industry, company size and revenue, and the original job-post URL.</p>
-        <p>Because attribute availability varies across postings, we restrict the analytical sample to offers containing at least a job title, a job description, and the original URL. We additionally remove duplicates with identical titles and descriptions, both within each job board and across boards.</p>
-        <p>Both portals impose practical result limits for broad queries. Indeed typically exposes up to 1,000 postings and Careerjet up to 2,000. To improve coverage, we run multiple searches by region within each country and monitor cases where the maximum visible result count is returned, since that suggests that additional postings may be omitted.</p>
+        <p>The data come from a <strong>major job posting aggregator</strong>. We selected it because it provides dedicated country-level sites across the markets included in the analysis.</p>
+        <p>For each country site, we developed Python web scrapers that retrieve job postings and extract core information such as job title, job description, company name, salary, job and company location, posting date, contract type, remote-work status, industry, company size and revenue, and the original job-post URL.</p>
+        <p>Because attribute availability varies across postings, we restrict the analytical sample to offers containing at least a job title, a job description, and the original URL. We additionally remove duplicates with identical titles and descriptions.</p>
+        <p>The aggregator imposes practical result limits for broad queries, exposing only a capped number of postings per search. To improve coverage, we run multiple searches by region within each country and monitor cases where the maximum visible result count is returned, since that suggests that additional postings may be omitted.</p>
         <p>The collection pipeline ran daily over a full year. This high-frequency collection schedule helped us capture changing posting intensity over time, while also reducing the risk that short-lived vacancies would be systematically missed.</p>
       </div>
     </div>
